@@ -1,0 +1,15 @@
+/* App-level styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Page transition effect */
+.page-enter {
+  animation: fadeIn 0.5s ease forwards;
+}
